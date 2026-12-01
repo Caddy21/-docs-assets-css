@@ -1,0 +1,5825 @@
+{
+  "0_normal": {
+    "activeProfile": "Großwache",
+    "profiles": {
+      "Feuerwache": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW2 Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 189,
+          "caption": "GTLF 10000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 190,
+          "caption": "GW-Waldbrand",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 7,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW Kats",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 187,
+          "caption": "TLF 3000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 188,
+          "caption": "TLF 5000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 192,
+          "caption": "AB-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 191,
+          "caption": "Anh Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "wildfire",
+          "caption": "RC-Modul: Waldbrand-Unterstützung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ],
+      "Werkfeuerwehr": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW2 Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 189,
+          "caption": "GTLF 10000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 190,
+          "caption": "GW-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 9,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW Kats",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 187,
+          "caption": "TLF 3000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 188,
+          "caption": "TLF 5000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 192,
+          "caption": "AB-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 191,
+          "caption": "Anh Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "wildfire",
+          "caption": "RC-Modul: Waldbrand-Unterstützung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ],
+      "Flughafenfeuerwehr": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW2 Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": true,
+          "amount": 6,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 189,
+          "caption": "GTLF 10000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 190,
+          "caption": "GW-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 10,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW Kats",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 187,
+          "caption": "TLF 3000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 188,
+          "caption": "TLF 5000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 192,
+          "caption": "AB-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 191,
+          "caption": "Anh Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "wildfire",
+          "caption": "RC-Modul: Waldbrand-Unterstützung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ],
+      "Großwache": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW2 Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 189,
+          "caption": "GTLF 10000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 190,
+          "caption": "GW-Waldbrand",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 7,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW Kats",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 187,
+          "caption": "TLF 3000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 188,
+          "caption": "TLF 5000 W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": true,
+          "amount": 10,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 192,
+          "caption": "AB-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 191,
+          "caption": "Anh Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "wildfire",
+          "caption": "RC-Modul: Waldbrand-Unterstützung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ],
+      "Testkonfiguration": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW2 Drohne",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW Kats",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": true,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ]
+    }
+  },
+  "0_small": {
+    "activeProfile": "FFw",
+    "profiles": {
+      "FFw": [
+        {
+          "typeId": 53,
+          "caption": "Dekon-P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 2,
+          "caption": "DLK 23",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 3,
+          "caption": "ELW 1",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 34,
+          "caption": "ELW 2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 129,
+          "caption": "ELW 2 Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 128,
+          "caption": "ELW Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 75,
+          "caption": "FLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 57,
+          "caption": "FwK",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 121,
+          "caption": "GTLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 189,
+          "caption": "GTLF 10000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 5,
+          "caption": "GW-A",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 27,
+          "caption": "GW-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 33,
+          "caption": "GW-Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 139,
+          "caption": "GW-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 104,
+          "caption": "GW-L1",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 105,
+          "caption": "GW-L2",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 11,
+          "caption": "GW-L2-Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 114,
+          "caption": "GW-Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 12,
+          "caption": "GW-Messtechnik",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 10,
+          "caption": "GW-Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 185,
+          "caption": "GW-Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 138,
+          "caption": "GW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 190,
+          "caption": "GW-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 83,
+          "caption": "GW-Werkfeuerwehr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 90,
+          "caption": "HLF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 30,
+          "caption": "HLF 20",
+          "checked": true,
+          "amount": 4,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 163,
+          "caption": "HLF Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 118,
+          "caption": "Kleintankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 88,
+          "caption": "KLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 1,
+          "caption": "LF 10",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 8,
+          "caption": "LF 10/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 9,
+          "caption": "LF 16-TS",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 0,
+          "caption": "LF 20",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 7,
+          "caption": "LF 20/16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 6,
+          "caption": "LF 8/6",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 107,
+          "caption": "LF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 89,
+          "caption": "MLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 126,
+          "caption": "MTF Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 106,
+          "caption": "MTF-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 36,
+          "caption": "MTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 140,
+          "caption": "MTW-Verpflegung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 166,
+          "caption": "PTLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 76,
+          "caption": "Rettungstreppe",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 4,
+          "caption": "RW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 162,
+          "caption": "RW-Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 167,
+          "caption": "SLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 13,
+          "caption": "SW 1000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 14,
+          "caption": "SW 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 15,
+          "caption": "SW 2000-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 16,
+          "caption": "SW-Kats",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 120,
+          "caption": "Tankwagen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 26,
+          "caption": "TLF 16",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 21,
+          "caption": "TLF 16/24-Tr",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 22,
+          "caption": "TLF 16/25",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 23,
+          "caption": "TLF 16/45",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 24,
+          "caption": "TLF 20/40",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 25,
+          "caption": "TLF 20/40-SL",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 17,
+          "caption": "TLF 2000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 18,
+          "caption": "TLF 3000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 187,
+          "caption": "TLF 3000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 87,
+          "caption": "TLF 4000",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 188,
+          "caption": "TLF 5000 W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 20,
+          "caption": "TLF 8/18",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 19,
+          "caption": "TLF 8/8",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 85,
+          "caption": "TM 50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 37,
+          "caption": "TSF-W",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 86,
+          "caption": "Turbolöscher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 84,
+          "caption": "ULF mit Löscharm",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 46,
+          "caption": "WLF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 48,
+          "caption": "AB-Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 54,
+          "caption": "AB-Dekon-P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 78,
+          "caption": "AB-Einsatzleitung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 77,
+          "caption": "AB-Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 142,
+          "caption": "AB-Küche",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 108,
+          "caption": "AB-L",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 119,
+          "caption": "AB-Lösch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 116,
+          "caption": "AB-Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 71,
+          "caption": "AB-MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 180,
+          "caption": "AB-NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 179,
+          "caption": "AB-NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 49,
+          "caption": "AB-Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 47,
+          "caption": "AB-Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 164,
+          "caption": "AB-Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 62,
+          "caption": "AB-Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 169,
+          "caption": "AB-Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 117,
+          "caption": "AB-Tank",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 192,
+          "caption": "AB-Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 170,
+          "caption": "AB-Wasser/Schaum",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 115,
+          "caption": "Anh Lüfter",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 143,
+          "caption": "Anh Schlauch",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 168,
+          "caption": "Anh Sonderlöschmittel",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 186,
+          "caption": "Anh Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 191,
+          "caption": "Anh Waldbrand",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 141,
+          "caption": "FKH",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 113,
+          "caption": "NEA200",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 111,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "breathing_protection",
+          "caption": "RC-Modul: Atemschutz",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "decon",
+          "caption": "RC-Modul: Dekon P",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "drone",
+          "caption": "RC-Modul: Drohne",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hazmat",
+          "caption": "RC-Modul: Gefahrgut",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hight_rescue",
+          "caption": "RC-Modul: Höhenrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "oil",
+          "caption": "RC-Modul: Öl",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "heavy_rescue",
+          "caption": "RC-Modul: Rüst",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "railway_fire",
+          "caption": "RC-Modul: Schiene",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water",
+          "caption": "RC-Modul: Schlauch/Wasser",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "hose_water_2",
+          "caption": "RC-Modul: Schlauch/Wasser (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam_large",
+          "caption": "RC-Modul: Sonderlöschmittel (groß)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "foam",
+          "caption": "RC-Modul: Sonderlöschmittel (klein)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "diver",
+          "caption": "RC-Modul: Taucher",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "animal_rescue",
+          "caption": "RC-Modul: Tierrettung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "storm",
+          "caption": "RC-Modul: Unwetter/Starkregen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        },
+        {
+          "typeId": "wildfire",
+          "caption": "RC-Modul: Waldbrand-Unterstützung",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ]
+    }
+  },
+  "2_normal": {
+    "activeProfile": "RD",
+    "profiles": {
+      "RD": [
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 55,
+          "caption": "KdoW-LNA",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 56,
+          "caption": "KdoW-OrgL",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": true,
+          "amount": 5
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": true,
+          "amount": 7
+        }
+      ]
+    }
+  },
+  "5_normal": {
+    "activeProfile": "RTH",
+    "profiles": {
+      "RTH": [
+        {
+          "typeId": 31,
+          "caption": "RTH",
+          "checked": true,
+          "amount": 5,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 157,
+          "caption": "RTH Winde",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "rescue_lift",
+          "caption": "Rettungswinde",
+          "checked": true,
+          "amount": 4,
+          "itemType": "equipment"
+        }
+      ]
+    }
+  },
+  "6_normal": {
+    "activeProfile": "POL",
+    "profiles": {
+      "POL": [
+        {
+          "typeId": 94,
+          "caption": "DHuFüKW",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 32,
+          "caption": "FuStW",
+          "checked": true,
+          "amount": 11
+        },
+        {
+          "typeId": 184,
+          "caption": "FuStW (AP)",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 103,
+          "caption": "FuStW (DGL)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 52,
+          "caption": "GefKw",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 95,
+          "caption": "Polizeimotorrad",
+          "checked": true,
+          "amount": 4
+        },
+        {
+          "typeId": 98,
+          "caption": "Zivilstreifenwagen",
+          "checked": true,
+          "amount": 2
+        }
+      ]
+    }
+  },
+  "9_normal": {
+    "activeProfile": "THW",
+    "profiles": {
+      "THW": [
+        {
+          "typeId": 178,
+          "caption": "Anh 12 Lbw (FGr Log-V)",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 102,
+          "caption": "Anh 7",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 44,
+          "caption": "Anh DLE",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 146,
+          "caption": "Anh FüLa",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 92,
+          "caption": "Anh Hund",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 68,
+          "caption": "Anh MzAB",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 66,
+          "caption": "Anh MzB",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 183,
+          "caption": "Anh Plattform (FGr BrB)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 67,
+          "caption": "Anh SchlB",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 101,
+          "caption": "Anh SwPu",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 43,
+          "caption": "BRmG R",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 147,
+          "caption": "FmKW",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 145,
+          "caption": "FüKomKW",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 144,
+          "caption": "FüKW (THW)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 39,
+          "caption": "GKW",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 122,
+          "caption": "LKW 7 Lbw (FGr E)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 176,
+          "caption": "LKW 7 Lbw (FGr Log-V)",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 123,
+          "caption": "LKW 7 Lbw (FGr WP)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 65,
+          "caption": "LKW 7 Lkr 19 tm",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 42,
+          "caption": "LKW K 9",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 100,
+          "caption": "MLW 4",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 45,
+          "caption": "MLW 5",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 182,
+          "caption": "Mobilkran",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 148,
+          "caption": "MTW-FGr K",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 177,
+          "caption": "MTW-FGr Log-V",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 93,
+          "caption": "MTW-O",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 124,
+          "caption": "MTW-OV",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 125,
+          "caption": "MTW-Tr UL",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 40,
+          "caption": "MTW-TZ",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 181,
+          "caption": "MzGW (FGr BrB)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 41,
+          "caption": "MzGW (FGr N)",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 109,
+          "caption": "MzGW SB",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 112,
+          "caption": "NEA200",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 110,
+          "caption": "NEA50",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 69,
+          "caption": "Tauchkraftwagen",
+          "checked": true,
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "11_normal": {
+    "activeProfile": "BePol",
+    "profiles": {
+      "BePol": [
+        {
+          "typeId": 136,
+          "caption": "Anh Pferdetransport",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 94,
+          "caption": "DHuFüKW",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 51,
+          "caption": "FüKW (Polizei)",
+          "checked": true,
+          "amount": 5
+        },
+        {
+          "typeId": 52,
+          "caption": "GefKw",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 50,
+          "caption": "GruKw",
+          "checked": true,
+          "amount": 9
+        },
+        {
+          "typeId": 165,
+          "caption": "LauKw",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 35,
+          "caption": "leBefKw",
+          "checked": true,
+          "amount": 4
+        },
+        {
+          "typeId": 82,
+          "caption": "MEK - MTF",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 81,
+          "caption": "MEK - ZF",
+          "checked": true,
+          "amount": 6
+        },
+        {
+          "typeId": 135,
+          "caption": "Pferdetransporter groß",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 134,
+          "caption": "Pferdetransporter klein",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 80,
+          "caption": "SEK - MTF",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 79,
+          "caption": "SEK - ZF",
+          "checked": true,
+          "amount": 6
+        },
+        {
+          "typeId": 72,
+          "caption": "WaWe 10",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 137,
+          "caption": "Zugfahrzeug Pferdetransport",
+          "checked": true,
+          "amount": 3
+        }
+      ]
+    }
+  },
+  "12_normal": {
+    "activeProfile": "SEG",
+    "profiles": {
+      "SEG": [
+        {
+          "typeId": 174,
+          "caption": "Anh TeSi",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 133,
+          "caption": "Bt LKW",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 131,
+          "caption": "Bt-Kombi",
+          "checked": true,
+          "amount": 4
+        },
+        {
+          "typeId": 59,
+          "caption": "ELW 1 (SEG)",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 132,
+          "caption": "FKH",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 171,
+          "caption": "GW TeSi",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 127,
+          "caption": "GW UAS",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 130,
+          "caption": "GW-Bt",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 60,
+          "caption": "GW-San",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 58,
+          "caption": "KTW Typ B",
+          "checked": true,
+          "amount": 3
+        },
+        {
+          "typeId": 172,
+          "caption": "LKW Technik (Notstrom)",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 173,
+          "caption": "MTW TeSi",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": true,
+          "amount": 1
+        },
+        {
+          "typeId": 175,
+          "caption": "NEA50",
+          "checked": false,
+          "amount": 1
+        },
+        {
+          "typeId": 91,
+          "caption": "Rettungshundefahrzeug",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": true,
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "13_normal": {
+    "activeProfile": "PHS",
+    "profiles": {
+      "PHS": [
+        {
+          "typeId": 61,
+          "caption": "Polizeihubschrauber",
+          "checked": true,
+          "amount": 10,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 156,
+          "caption": "Polizeihubschrauber mit verbauter Winde",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 96,
+          "caption": "Außenlastbehälter (allgemein)",
+          "checked": true,
+          "amount": 5,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "police_lift",
+          "caption": "Rettungswinde",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ]
+    }
+  },
+  "15_normal": {
+    "activeProfile": "WR",
+    "profiles": {
+      "WR": [
+        {
+          "typeId": 63,
+          "caption": "GW-Taucher",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 64,
+          "caption": "GW-Wasserrettung",
+          "checked": true,
+          "amount": 2
+        },
+        {
+          "typeId": 70,
+          "caption": "MZB",
+          "checked": true,
+          "amount": 2
+        }
+      ]
+    }
+  },
+  "25_normal": {
+    "activeProfile": "BR",
+    "profiles": {
+      "BR": [
+        {
+          "typeId": 152,
+          "caption": "ATV",
+          "checked": true,
+          "amount": 4,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 151,
+          "caption": "ELW Bergrettung",
+          "checked": true,
+          "amount": 3,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 73,
+          "caption": "GRTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 150,
+          "caption": "GW-Bergrettung",
+          "checked": true,
+          "amount": 5,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 149,
+          "caption": "GW-Bergrettung (NEF)",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 158,
+          "caption": "GW-Höhenrettung (Bergrettung)",
+          "checked": true,
+          "amount": 3,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 153,
+          "caption": "Hundestaffel (Bergrettung)",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 97,
+          "caption": "ITW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 38,
+          "caption": "KTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 74,
+          "caption": "NAW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 29,
+          "caption": "NEF",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 28,
+          "caption": "RTW",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 154,
+          "caption": "Schneefahrzeug",
+          "checked": true,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 155,
+          "caption": "Anh Höhenrettung (Bergrettung)",
+          "checked": false,
+          "amount": 1,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": "mountain_drone",
+          "caption": "Drohnen",
+          "checked": false,
+          "amount": 1,
+          "itemType": "equipment"
+        }
+      ]
+    }
+  },
+  "26_normal": {
+    "activeProfile": "SNR",
+    "profiles": {
+      "SNR": [
+        {
+          "typeId": 160,
+          "caption": "Seenotrettungsboot",
+          "checked": true,
+          "amount": 2,
+          "itemType": "vehicle"
+        },
+        {
+          "typeId": 159,
+          "caption": "Seenotrettungskreuzer",
+          "checked": true,
+          "amount": 3,
+          "itemType": "vehicle"
+        }
+      ]
+    }
+  },
+  "29_normal": {
+    "activeProfile": "AP",
+    "profiles": {
+      "AP": [
+        {
+          "typeId": 184,
+          "caption": "FuStW (AP)",
+          "checked": true,
+          "amount": 10,
+          "itemType": "vehicle"
+        }
+      ]
+    }
+  }
+}
